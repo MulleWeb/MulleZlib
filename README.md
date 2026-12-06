@@ -55,7 +55,7 @@ Adds the following compression and decompressions methods to **NSData**:
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleZlib to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleZlib to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleZlib
@@ -65,7 +65,7 @@ mulle-sde add github:MulleWeb/MulleZlib
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleZlib and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleZlib and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
