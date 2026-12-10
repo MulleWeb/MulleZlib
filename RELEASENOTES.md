@@ -2,15 +2,12 @@
 
 
 
+* Fix mulle-sde links in README to point to the project site instead of the GitHub repo
+* Pin MulleFoundationBase and mulle-objc-tools dependencies to the 0.30 and 0.25 release tags
 
 
-
-
-
-
-
-
-* build dependency renamed from mulle-objc-list to mulle-objc-tools, update your dependency references accordingly
+* `CREATE_OBJC_DEPS_INC` is now only honored when `MULLE_REFLECT` is set, so the ObjC deps include is created during `reflect` instead of every build
+* avoids stale or unintended regeneration of the generated ObjC dependency include during normal craft/check runs
 
 ### 0.15.16
 
