@@ -1,6 +1,6 @@
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleZlib VERSION 0.15.17 LANGUAGES C)
+project( MulleZlib VERSION 0.15.18 LANGUAGES C)
 
 
 

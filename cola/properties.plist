@@ -8,6 +8,7 @@
       name="MulleZlib";
       user="MulleWeb";
       repo="MulleZlib";
+      version="0.15.18";
       homepage="https://github.com/MulleWeb/MulleZlib";
       license="UNLICENSED";
    };

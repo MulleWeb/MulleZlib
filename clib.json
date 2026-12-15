@@ -1,6 +1,6 @@
 {
    "name" : "MulleZlib",
-   "version" : "0.15.17",
+   "version" : "0.15.18",
    "description" : "🐘 Zlib compression for mulle-objc",
    "keywords" : [],
    "license" : "UNLICENSED",
