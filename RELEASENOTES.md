@@ -5,6 +5,7 @@
 
 
 
+
 * Fix mulle-sde links in README to point to the project site instead of the GitHub repo
 * Pin MulleFoundationBase and mulle-objc-tools dependencies to the 0.30 and 0.25 release tags
 
